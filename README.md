@@ -63,3 +63,7 @@ If you previously customized `faketec_presets_v03.json` in another folder, merge
 Test on one matching FakeTec: normal status startup, Link Check twice consecutively (no 60-second cooldown), discovery responses and no-reply case, HOME counts and stale behavior, PIN visibility with phone disconnected, BLE reconnect, voltage across all screens, direct-send ACK pending and matching ACK alerts with/without phone, Quick Msg ON/OFF and startup default after reboot, SEND-first selection, CANCEL behavior, and safe short/double presses. Preserve a known-good firmware and identity/settings backup. Do not publish any device private keys or backups.
 
 Based on open-source MeshCore; independent AI-assisted modification. Source build kit and documentation are provided for inspection and community testing.
+
+## v0.5.6 Outbox Alpha 4
+
+Experimental firmware with DM and group message recovery, improved standalone messaging, and multi-tap navigation. See [documentation](outbox-v056/README.md).
